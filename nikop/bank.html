@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E-Commerce Website</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+        }
+        header {
+            background: #111;
+            color: #fff;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        header h1 { 
+            margin: 0;
+        }
+        nav a {
+            color: #fff;
+            margin: 0 15px;
+            text-decoration: none;
+            font-size: 16px;
+        }
+        .hero {
+    background: url('main.jpg') no-repeat center/cover;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    text-shadow: 2px 2px 5px #000;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+        .container {
+            width: 90%;
+            margin: 30px auto;
+        }
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .product {
+            background: #fff;
+            border-radius: 8px;
+            padding: 15px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .product img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        .product h3 {
+            margin: 10px 0;
+        }
+        .product button {
+            padding: 10px 20px;
+            background: #111;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .product button:hover {
+            background: #444;
+        }
+        footer {
+            background: #111;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    @media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+    nav a {
+        display: inline-block;
+        margin: 10px;
+    }
+    .hero {
+        font-size: 28px;
+        padding: 20px;
+        height: 250px;
+    }
+    .products {
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    }
+    .product img {
+        height: 180px;
+    }
+}
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 22px;
+    }
+    nav a {
+        font-size: 14px;
+    }
+    .hero {
+        font-size: 22px;
+        height: 200px;
+    }
+    .product h3 {
+        font-size: 16px;
+    }
+    .product p {
+        font-size: 14px;
+    }
+    .product button {
+        padding: 8px 15px;
+    }
+}
+
+</style>
+</head>
+<body>
+
+<header>
+    <h1> Tech Wave </h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Products</a>
+        <a href="#">Cart</a>
+        <a href="#">Login</a>
+    </nav>
+</header>
+
+<div class="hero">  </div>
+
+<div class="container">
+    <h2>PRODUCTS</h2>
+    <div class="products">
+        <div class="product">
+            <img src='moto.jpg' alt="Product 1">
+            <h3> Motorola edge 50 pro  </h3>
+            <p> ₹ 39,999 </p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src='iPhone17.jpg' alt="Product 2">
+             <h3> Iphone 17 pro max </h3>
+            <p> ₹ 1,49,900 </p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src='samsung.jpg' alt="Product 3">
+            <h3>Samsung s24 ultra </h3>
+            <p>₹ 1,19,000 </p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src= 'google pixel.jpg' alt="Product 4">
+            <h3> Google pixel </h3>
+            <p>₹ 70000</p>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>© 2025 Tech Wave. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
+<script>
+  window.watsonAssistantChatOptions = {
+    integrationID: "d5dfe478-f65c-425d-874f-0a35680c0e93", // The ID of this integration.
+    region: "au-syd", // The region your integration is hosted in.
+    serviceInstanceID: "d7ac263a-02b3-41db-9525-316065352e33", // The ID of your service instance.
+    onLoad: async (instance) => { await instance.render(); }
+  };
+  setTimeout(function(){
+    const t=document.createElement('script');
+    t.src="https://web-chat.global.assistant.watson.appdomain.cloud/versions/" + (window.watsonAssistantChatOptions.clientVersion || 'latest') + "/WatsonAssistantChatEntry.js";
+    document.head.appendChild(t);
+  });
+</script>
